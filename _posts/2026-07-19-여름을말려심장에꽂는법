@@ -2,7 +2,7 @@
 layout: post
 title: 여름을 말려 심장에 꽂는 법
 subtitle: 2026.07.19
-permalink: /open_testlog/
+permalink: /lisel_summer/
 ---
 
 {% include_relative summer.html %}
